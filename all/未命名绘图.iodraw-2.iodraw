@@ -31,6 +31,9 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-8" value="多租户与权限管理" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-5">
           <mxGeometry x="280" y="35" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="pKWBb940dYMJ4I5N-U_z-9" target="pKWBb940dYMJ4I5N-U_z-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-9" value="Layer3 - 业务逻辑层" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="60" y="350" width="570" height="110" as="geometry" />
         </mxCell>
@@ -45,6 +48,12 @@
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-13" value="DeepDoc异步解析与分块&lt;div&gt;（OCR / 版面 / 表格）&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
           <mxGeometry x="410" y="35" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="pKWBb940dYMJ4I5N-U_z-15" target="pKWBb940dYMJ4I5N-U_z-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="pKWBb940dYMJ4I5N-U_z-15" target="pKWBb940dYMJ4I5N-U_z-25">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-15" value="Layer4 - 基础支撑层" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="77.5" y="500" width="540" height="110" as="geometry" />
