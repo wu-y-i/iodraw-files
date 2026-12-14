@@ -118,8 +118,8 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-41" value="API / MCP调用" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="690" y="520" width="87" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-61" value="Go语言单一核心二进制、模块化单体" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="20" y="260" height="30" as="geometry" />
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-61" value="Go语言单一核心二进制、模块化单体" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="20" y="260" width="20" height="160" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
