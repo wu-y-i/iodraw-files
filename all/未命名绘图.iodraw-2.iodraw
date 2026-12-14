@@ -7,7 +7,7 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-14" value="" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=none;verticalAlign=top;horizontal=0;align=center;" vertex="1" parent="1">
           <mxGeometry x="5" y="190" width="685" height="450" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-1" value="Layer1 - 表现层" style="swimlane;whiteSpace=wrap;html=1;swimlaneLine=1;glass=0;collapsible=0;fillColor=#DCE6F2;strokeColor=#666666;fontColor=#333333;rounded=1;shadow=0;swimlaneFillColor=#F8FAFC;startSize=30;" vertex="1" parent="1">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-1" value="Layer1 - 表现层&lt;div style=&quot;font-size: 8px;&quot;&gt;多端交互与接入入口&lt;/div&gt;" style="swimlane;whiteSpace=wrap;html=1;swimlaneLine=1;glass=0;collapsible=0;fillColor=#DCE6F2;strokeColor=#666666;fontColor=#333333;rounded=1;shadow=0;swimlaneFillColor=#F8FAFC;startSize=30;" vertex="1" parent="1">
           <mxGeometry x="60" y="50" width="580" height="130" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-2" value="Python SDK" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-1">
