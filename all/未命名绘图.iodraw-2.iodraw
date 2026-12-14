@@ -107,7 +107,7 @@
           <mxGeometry x="440" width="140" height="20" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-25" value="外部系统" style="swimlane;whiteSpace=wrap;html=1;collapsible=0;fillColor=#E2E8F0;fontColor=#333333;strokeColor=#666666;rounded=1;swimlaneFillColor=#F8FAFC;startSize=20;" vertex="1" parent="1">
-          <mxGeometry x="840" y="450" width="300" height="210" as="geometry" />
+          <mxGeometry x="820" y="450" width="300" height="210" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-26" value="&lt;b&gt;大语言模型&lt;/b&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;LLM生成与推理&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-25">
           <mxGeometry x="17" y="35" width="123" height="60" as="geometry" />
@@ -118,7 +118,7 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-29" value="&lt;b&gt;外部MCP工具&lt;/b&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;第三方服务与数据源&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-25">
           <mxGeometry x="17" y="121" width="123" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-27" value="向量/重排模型" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-25">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-27" value="&lt;b&gt;向量/重排模型&lt;/b&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;Embedding / Rerank&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-25">
           <mxGeometry x="160" y="121" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-63" value="外部模型与工具生态" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=8;fontStyle=1" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-25">
@@ -133,8 +133,8 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-40" value="异步消费" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="200" y="460" width="87" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-41" value="API / MCP调用" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="690" y="520" width="87" height="30" as="geometry" />
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-41" value="API / MCP调用" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="690" y="555" width="87" height="30" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-61" value="G&lt;span style=&quot;background-color: initial;&quot;&gt;o语言单一核心二进制&lt;/span&gt;&lt;div&gt;&lt;div&gt;、模块化单体&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;" vertex="1" parent="1">
           <mxGeometry x="20" y="220" width="20" height="390" as="geometry" />
