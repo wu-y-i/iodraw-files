@@ -55,7 +55,7 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-12" value="&lt;b&gt;Agentic对话与图谱&lt;/b&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;多步推理与GraphRAG&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;fillColor=#E8F4FD;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
           <mxGeometry x="300" y="35" width="110" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-13" value="DeepDoc异步解析与分块&lt;div&gt;（OCR / 版面 / 表格）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;fillColor=#FFF3E0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-13" value="&lt;b&gt;DeepDoc异步解析&lt;/b&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;OCR、版面、表格与分块&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;fillColor=#FFF3E0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
           <mxGeometry x="430" y="35" width="140" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-65" value="核心RAG与解析引擎" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=8;fontStyle=1" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
