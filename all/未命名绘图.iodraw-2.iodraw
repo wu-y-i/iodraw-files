@@ -55,7 +55,7 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;dashPattern=12 12;" edge="1" parent="1" source="pKWBb940dYMJ4I5N-U_z-15" target="pKWBb940dYMJ4I5N-U_z-25">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-15" value="Layer4 - 抽象适配层" style="swimlane;whiteSpace=wrap;html=1;collapsible=0;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;rounded=1;" vertex="1" parent="1">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-15" value="Layer4 - 抽象适配层" style="swimlane;whiteSpace=wrap;html=1;collapsible=0;fillColor=#DCE6F2;fontColor=#333333;strokeColor=#666666;rounded=1;" vertex="1" parent="1">
           <mxGeometry x="60" y="500" width="580" height="110" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-16" value="模型与工具适配" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-15">
@@ -64,7 +64,7 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-19" value="存储与检索抽象&lt;br&gt;（Storage_factory）" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-15">
           <mxGeometry x="10" y="35" width="270" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-20" value="Layer5 - 基础设施与数据层" style="swimlane;whiteSpace=wrap;html=1;collapsible=0;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;rounded=1;" vertex="1" parent="1">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-20" value="Layer5 - 基础设施与数据层" style="swimlane;whiteSpace=wrap;html=1;collapsible=0;fillColor=#DCE6F2;fontColor=#333333;strokeColor=#666666;rounded=1;" vertex="1" parent="1">
           <mxGeometry x="60" y="660" width="580" height="180" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-21" value="对象存储&lt;div&gt;（MinIO / S3）&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
@@ -85,7 +85,7 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-17" value="缓存与检查点&lt;div&gt;（Kvrocks）&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
           <mxGeometry x="400" y="110" width="170" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-25" value="外部系统" style="swimlane;whiteSpace=wrap;html=1;collapsible=0;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;rounded=1;" vertex="1" parent="1">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-25" value="外部系统" style="swimlane;whiteSpace=wrap;html=1;collapsible=0;fillColor=#DCE6F2;fontColor=#333333;strokeColor=#666666;rounded=1;" vertex="1" parent="1">
           <mxGeometry x="840" y="450" width="300" height="210" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-26" value="大语言模型" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-25">
