@@ -47,7 +47,7 @@
           <mxGeometry x="410" y="35" width="150" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-15" value="Layer4 - 基础支撑层" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="130" y="500" width="410" height="110" as="geometry" />
+          <mxGeometry x="130" y="500" width="540" height="110" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-16" value="模型与工具适配" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-15">
           <mxGeometry x="10" y="35" width="120" height="60" as="geometry" />
@@ -57,6 +57,9 @@
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-18" value="消息队列" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-15">
           <mxGeometry x="280" y="35" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-19" value="存储与检索抽象" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-15">
+          <mxGeometry x="410" y="35" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
