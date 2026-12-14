@@ -10,10 +10,10 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-1" value="Layer1 - 表现层" style="swimlane;whiteSpace=wrap;html=1;swimlaneLine=1;glass=0;collapsible=0;fillColor=#DCE6F2;strokeColor=#666666;fontColor=#333333;rounded=1;shadow=0;swimlaneFillColor=#F8FAFC;" vertex="1" parent="1">
           <mxGeometry x="60" y="70" width="580" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-2" value="Python SDK" style="rounded=1;whiteSpace=wrap;html=1;glass=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-1">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-2" value="Python SDK" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-1">
           <mxGeometry x="10" y="35" width="170" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-3" value="REST / MCP 客户端" style="rounded=1;whiteSpace=wrap;html=1;glass=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-1">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-3" value="REST / MCP 客户端" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-1">
           <mxGeometry x="210" y="35" width="160" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-4" value="Web前端控制台&lt;div&gt;（React）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-1">
@@ -25,28 +25,28 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-5" value="Layer2 - 接入层" style="swimlane;whiteSpace=wrap;html=1;collapsible=0;fillColor=#DCE6F2;fontColor=#333333;strokeColor=#666666;rounded=1;swimlaneFillColor=#F8FAFC;" vertex="1" parent="1">
           <mxGeometry x="60" y="210" width="580" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-6" value="API路由与鉴权" style="rounded=1;whiteSpace=wrap;html=1;glass=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-5">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-6" value="API路由与鉴权" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-5">
           <mxGeometry x="10" y="35" width="170" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-7" value="Admin系统管理" style="rounded=1;whiteSpace=wrap;html=1;glass=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-5">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-7" value="Admin系统管理" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-5">
           <mxGeometry x="210" y="35" width="160" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-8" value="多租户与权限管理" style="rounded=1;whiteSpace=wrap;html=1;glass=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-5">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-8" value="多租户与权限管理" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-5">
           <mxGeometry x="400" y="35" width="170" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-9" value="Layer3 - 业务逻辑层" style="swimlane;whiteSpace=wrap;html=1;collapsible=0;fillColor=#DCE6F2;fontColor=#333333;strokeColor=#666666;rounded=1;swimlaneFillColor=#F8FAFC;" vertex="1" parent="1">
           <mxGeometry x="60" y="350" width="580" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-10" value="知识库与&lt;span style=&quot;background-color: initial;&quot;&gt;文档管理&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-10" value="知识库与&lt;span style=&quot;background-color: initial;&quot;&gt;文档管理&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
           <mxGeometry x="10" y="35" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-11" value="RAG混合检索与重排" style="rounded=1;whiteSpace=wrap;html=1;glass=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-11" value="RAG混合检索与重排" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
           <mxGeometry x="150" y="35" width="130" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-12" value="Agentic对话与GraphRAG" style="rounded=1;whiteSpace=wrap;html=1;glass=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-12" value="Agentic对话与GraphRAG" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
           <mxGeometry x="300" y="35" width="110" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-13" value="DeepDoc异步解析与分块&lt;div&gt;（OCR / 版面 / 表格）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-13" value="DeepDoc异步解析与分块&lt;div&gt;（OCR / 版面 / 表格）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
           <mxGeometry x="430" y="35" width="140" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="pKWBb940dYMJ4I5N-U_z-15" target="pKWBb940dYMJ4I5N-U_z-20">
@@ -58,46 +58,46 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-15" value="Layer4 - 抽象适配层" style="swimlane;whiteSpace=wrap;html=1;collapsible=0;fillColor=#DCE6F2;fontColor=#333333;strokeColor=#666666;rounded=1;swimlaneFillColor=#F8FAFC;" vertex="1" parent="1">
           <mxGeometry x="60" y="500" width="580" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-16" value="模型与工具适配" style="rounded=1;whiteSpace=wrap;html=1;glass=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-15">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-16" value="模型与工具适配" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-15">
           <mxGeometry x="300" y="35" width="270" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-19" value="存储与检索抽象&lt;br&gt;（Storage_factory）" style="rounded=1;whiteSpace=wrap;html=1;glass=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-15">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-19" value="存储与检索抽象&lt;br&gt;（Storage_factory）" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-15">
           <mxGeometry x="10" y="35" width="270" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-20" value="Layer5 - 基础设施与数据层" style="swimlane;whiteSpace=wrap;html=1;collapsible=0;fillColor=#DCE6F2;fontColor=#333333;strokeColor=#666666;rounded=1;swimlaneFillColor=#F8FAFC;" vertex="1" parent="1">
           <mxGeometry x="60" y="660" width="580" height="180" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-21" value="对象存储&lt;div&gt;（MinIO / S3）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-21" value="对象存储&lt;div&gt;（MinIO / S3）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
           <mxGeometry x="10" y="35" width="170" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-22" value="日志与可观察性&lt;div&gt;（ClickHouse）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-22" value="日志与可观察性&lt;div&gt;（ClickHouse）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
           <mxGeometry x="200" y="35" width="180" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-23" value="关系元数据&lt;div&gt;（Mysql / OceanBase）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-23" value="关系元数据&lt;div&gt;（Mysql / OceanBase）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
           <mxGeometry x="400" y="35" width="170" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-24" value="全文与向量引擎" style="rounded=1;whiteSpace=wrap;html=1;glass=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-24" value="全文与向量引擎" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
           <mxGeometry x="10" y="110" width="170" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-18" value="消息队列&lt;div&gt;（NATS JetStream）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-18" value="消息队列&lt;div&gt;（NATS JetStream）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
           <mxGeometry x="200" y="110" width="180" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-17" value="缓存与检查点&lt;div&gt;（Kvrocks）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-17" value="缓存与检查点&lt;div&gt;（Kvrocks）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
           <mxGeometry x="400" y="110" width="170" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-25" value="外部系统" style="swimlane;whiteSpace=wrap;html=1;collapsible=0;fillColor=#DCE6F2;fontColor=#333333;strokeColor=#666666;rounded=1;swimlaneFillColor=#F8FAFC;" vertex="1" parent="1">
           <mxGeometry x="840" y="450" width="300" height="210" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-26" value="大语言模型" style="rounded=1;whiteSpace=wrap;html=1;glass=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-25">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-26" value="大语言模型" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-25">
           <mxGeometry x="17" y="35" width="123" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-28" value="多模态视觉模型" style="rounded=1;whiteSpace=wrap;html=1;glass=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-25">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-28" value="多模态视觉模型" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-25">
           <mxGeometry x="160" y="35" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-29" value="外部MCP工具" style="rounded=1;whiteSpace=wrap;html=1;glass=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-25">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-29" value="外部MCP工具" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-25">
           <mxGeometry x="17" y="121" width="123" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-27" value="向量/重排模型" style="rounded=1;whiteSpace=wrap;html=1;glass=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-25">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-27" value="向量/重排模型" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-25">
           <mxGeometry x="160" y="121" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="pKWBb940dYMJ4I5N-U_z-1" target="pKWBb940dYMJ4I5N-U_z-5">
