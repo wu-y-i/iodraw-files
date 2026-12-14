@@ -10,7 +10,7 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-1" value="Layer1 - 表现层" style="swimlane;whiteSpace=wrap;html=1;swimlaneLine=1;glass=0;collapsible=0;fillColor=#DCE6F2;strokeColor=#666666;fontColor=#333333;rounded=1;shadow=0;swimlaneFillColor=#F8FAFC;startSize=20;" vertex="1" parent="1">
           <mxGeometry x="60" y="70" width="580" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-2" value="Python SDK" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-1">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-2" value="&lt;b&gt;Python SDK&lt;/b&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;开发者集成调用&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-1">
           <mxGeometry x="10" y="35" width="170" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-3" value="&lt;b&gt;REST / MCP 客户端&lt;/b&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;开放协议与生态接入&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-1">
