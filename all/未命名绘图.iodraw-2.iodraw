@@ -70,7 +70,7 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-76" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;strokeWidth=2;" edge="1" parent="1" source="pKWBb940dYMJ4I5N-U_z-15" target="pKWBb940dYMJ4I5N-U_z-9">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-15" value="Layer4 - 抽象适配层" style="swimlane;whiteSpace=wrap;html=1;collapsible=0;fillColor=#DCE6F2;fontColor=#333333;strokeColor=#666666;rounded=1;swimlaneFillColor=#F8FAFC;startSize=20;" vertex="1" parent="1">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-15" value="Layer4 - 抽象适配层" style="swimlane;whiteSpace=wrap;html=1;collapsible=0;fillColor=#DCE6F2;fontColor=#000000;strokeColor=#666666;rounded=1;swimlaneFillColor=#F8FAFC;startSize=20;" vertex="1" parent="1">
           <mxGeometry x="60" y="520" width="580" height="110" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-16" value="&lt;b&gt;模型与工具适配&lt;/b&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;统一封装LLM与MCP协议&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-15">
@@ -82,7 +82,7 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-67" value="引擎解耦与协议适配" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=8;fontStyle=1" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-15">
           <mxGeometry x="440" width="140" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-20" value="Layer5 - 基础设施与数据层" style="swimlane;whiteSpace=wrap;html=1;collapsible=0;fillColor=#DCE6F2;fontColor=#333333;strokeColor=#666666;rounded=1;swimlaneFillColor=#F8FAFC;" vertex="1" parent="1">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-20" value="Layer5 - 基础设施与数据层" style="swimlane;whiteSpace=wrap;html=1;collapsible=0;fillColor=#DCE6F2;fontColor=#000000;strokeColor=#666666;rounded=1;swimlaneFillColor=#F8FAFC;" vertex="1" parent="1">
           <mxGeometry x="60" y="660" width="580" height="180" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-21" value="&lt;b&gt;对象存储&lt;/b&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;MinIO / S3&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
@@ -107,7 +107,7 @@
           <mxGeometry x="440" width="140" height="20" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-25" value="外部系统" style="swimlane;whiteSpace=wrap;html=1;collapsible=0;fillColor=#E2E8F0;fontColor=#000000;strokeColor=#666666;rounded=1;swimlaneFillColor=#F8FAFC;startSize=35;verticalAlign=top;" vertex="1" parent="1">
-          <mxGeometry x="747" y="375" width="193" height="365" as="geometry" />
+          <mxGeometry x="747" y="392.5" width="193" height="365" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-26" value="&lt;b&gt;大语言模型&lt;/b&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;LLM生成与推理&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-25">
           <mxGeometry x="20" y="45" width="153" height="60" as="geometry" />
@@ -134,7 +134,7 @@
           <mxGeometry x="414" y="480" width="87" height="40" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-41" value="API / MCP调用" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" vertex="1" parent="1">
-          <mxGeometry x="660" y="540" width="87" height="30" as="geometry" />
+          <mxGeometry x="650" y="540" width="87" height="30" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-69" value="ragflow_server：Go单一核心二进制/模块化单体" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" vertex="1" parent="1">
           <mxGeometry x="40" y="190" width="290" height="30" as="geometry" />
