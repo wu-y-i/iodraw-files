@@ -23,16 +23,16 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-5" value="Layer2 - 接入层" style="swimlane;whiteSpace=wrap;html=1;collapsible=0;fillColor=#DCE6F2;fontColor=#333333;strokeColor=#666666;rounded=1;swimlaneFillColor=#F8FAFC;" vertex="1" parent="1">
-          <mxGeometry x="60" y="210" width="580" height="110" as="geometry" />
+          <mxGeometry x="60" y="200" width="580" height="130" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-6" value="API路由与鉴权" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-5">
-          <mxGeometry x="10" y="35" width="170" height="60" as="geometry" />
+          <mxGeometry x="10" y="50" width="170" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-7" value="Admin系统管理" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-5">
-          <mxGeometry x="210" y="35" width="160" height="60" as="geometry" />
+          <mxGeometry x="210" y="50" width="160" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-8" value="多租户与权限管理" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-5">
-          <mxGeometry x="400" y="35" width="170" height="60" as="geometry" />
+          <mxGeometry x="400" y="50" width="170" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="pKWBb940dYMJ4I5N-U_z-9" target="pKWBb940dYMJ4I5N-U_z-15">
           <mxGeometry relative="1" as="geometry" />
