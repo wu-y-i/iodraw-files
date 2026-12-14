@@ -148,8 +148,8 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-73" value="同步在线链路" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" vertex="1" parent="1">
           <mxGeometry x="787" y="80" width="93" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-74" value="异步消息消费链路" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" vertex="1" parent="1">
-          <mxGeometry x="787" y="110" width="113" height="20" as="geometry" />
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-74" value="异步消息消费链路" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="800" y="110" width="113" height="20" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
