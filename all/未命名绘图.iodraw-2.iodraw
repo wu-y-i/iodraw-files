@@ -82,10 +82,10 @@
           <mxGeometry x="280" y="35" width="140" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-24" value="全文与向量引擎" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
-          <mxGeometry x="430" y="35" width="100" height="60" as="geometry" />
+          <mxGeometry x="10" y="110" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-18" value="消息队列&lt;div&gt;（NATS JetStream）&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
-          <mxGeometry x="542.5" y="35" width="120" height="60" as="geometry" />
+          <mxGeometry x="140" y="110" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-17" value="缓存与检查点&lt;div&gt;（Kvrocks）&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
           <mxGeometry x="678.75" y="35" width="130" height="60" as="geometry" />
