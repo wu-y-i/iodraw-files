@@ -111,6 +111,9 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.764;entryY=0.018;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="pKWBb940dYMJ4I5N-U_z-9" target="pKWBb940dYMJ4I5N-U_z-15">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-39" value="投递任务" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="203" y="460" width="87" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
