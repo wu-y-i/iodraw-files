@@ -94,7 +94,7 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-23" value="&lt;b&gt;关系元数据&lt;/b&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;MySQL / OceanBase&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
           <mxGeometry x="400" y="35" width="170" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-24" value="全文与向量引擎&lt;div&gt;Elasticsearch / Infinity&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-24" value="&lt;b&gt;全文与向量引擎&lt;/b&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;Elasticsearch / Infinity&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
           <mxGeometry x="10" y="110" width="170" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-18" value="消息队列&lt;div&gt;（NATS JetStream）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;fillColor=#FFF3E0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
