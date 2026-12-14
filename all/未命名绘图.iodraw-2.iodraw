@@ -5,7 +5,7 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="pKWBb940dYMJ4I5N-U_z-14" value="Go语言单一核心二进制、模块化单体" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=none;verticalAlign=top;horizontal=0;align=center;" vertex="1" parent="1">
-          <mxGeometry x="5" y="190" width="685" height="290" as="geometry" />
+          <mxGeometry x="5" y="190" width="685" height="300" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-1" value="Layer1 - 表现层" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="140" y="70" width="410" height="110" as="geometry" />
@@ -113,6 +113,9 @@
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-39" value="投递任务" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="203" y="460" width="87" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-40" value="投递任务" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="414" y="460" width="87" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
