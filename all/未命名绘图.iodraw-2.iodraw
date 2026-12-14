@@ -19,8 +19,8 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-4" value="Web前端控制台&lt;div&gt;（React）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-1">
           <mxGeometry x="400" y="35" width="170" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-62" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-1">
-          <mxGeometry x="430" width="60" height="20" as="geometry" />
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-62" value="多端交互与接入入口" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=8;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-1">
+          <mxGeometry x="430" width="140" height="20" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="pKWBb940dYMJ4I5N-U_z-5" target="pKWBb940dYMJ4I5N-U_z-9">
           <mxGeometry relative="1" as="geometry" />
