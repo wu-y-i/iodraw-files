@@ -136,6 +136,9 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-61" value="G&lt;span style=&quot;background-color: initial;&quot;&gt;o语言单一核心二进制&lt;/span&gt;&lt;div&gt;&lt;div&gt;、模块化单体&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;" vertex="1" parent="1">
           <mxGeometry x="20" y="220" width="20" height="390" as="geometry" />
         </mxCell>
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-67" value="引擎解耦与协议适配" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=8;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="510" y="510" width="140" height="20" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
