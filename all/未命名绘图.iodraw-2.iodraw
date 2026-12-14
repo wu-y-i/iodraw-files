@@ -10,7 +10,7 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-2" value="Python SDK" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-1">
           <mxGeometry x="10" y="35" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-3" value="Python SDK" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-1">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-3" value="REST / MCP 客户端" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-1">
           <mxGeometry x="140" y="35" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
