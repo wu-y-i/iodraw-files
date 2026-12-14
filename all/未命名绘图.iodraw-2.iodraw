@@ -68,16 +68,16 @@
           <mxGeometry x="60" y="660" width="580" height="180" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-21" value="对象存储&lt;div&gt;（MinIO / S3）&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
-          <mxGeometry x="10" y="35" width="120" height="60" as="geometry" />
+          <mxGeometry x="10" y="35" width="170" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-22" value="日志与可观察性&lt;div&gt;（ClickHouse）&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
           <mxGeometry x="215" y="35" width="130" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-23" value="关系元数据&lt;div&gt;（Mysql / OceanBase）&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
-          <mxGeometry x="430" y="35" width="140" height="60" as="geometry" />
+          <mxGeometry x="400" y="35" width="170" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-24" value="全文与向量引擎" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
-          <mxGeometry x="10" y="110" width="120" height="60" as="geometry" />
+          <mxGeometry x="10" y="110" width="170" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-18" value="消息队列&lt;div&gt;（NATS JetStream）&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-20">
           <mxGeometry x="215" y="110" width="130" height="60" as="geometry" />
