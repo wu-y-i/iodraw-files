@@ -79,7 +79,7 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-25" value="外部系统" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="690" y="479" width="389" height="210" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-26" value="模型与工具适配" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-25">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-26" value="大语言模型" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-25">
           <mxGeometry x="17" y="35" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-28" value="消息队列" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-25">
