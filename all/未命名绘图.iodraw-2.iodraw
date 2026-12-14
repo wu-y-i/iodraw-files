@@ -7,7 +7,7 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-14" value="" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=none;verticalAlign=top;horizontal=0;align=center;" vertex="1" parent="1">
           <mxGeometry x="40" y="190" width="620" height="450" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-1" value="Layer1 - 表现层" style="swimlane;whiteSpace=wrap;html=1;swimlaneLine=1;glass=0;collapsible=0;fillColor=#DCE6F2;strokeColor=#666666;fontColor=#030303;rounded=1;shadow=0;swimlaneFillColor=#F8FAFC;startSize=20;" vertex="1" parent="1">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-1" value="Layer1 - 表现层" style="swimlane;whiteSpace=wrap;html=1;swimlaneLine=1;glass=0;collapsible=0;fillColor=#DCE6F2;strokeColor=#666666;fontColor=#000000;rounded=1;shadow=0;swimlaneFillColor=#F8FAFC;startSize=20;" vertex="1" parent="1">
           <mxGeometry x="60" y="70" width="580" height="110" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-2" value="&lt;b&gt;Python SDK&lt;/b&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;开发者集成调用&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-1">
@@ -43,7 +43,7 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-75" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;fontSize=12;strokeWidth=2;" edge="1" parent="1" source="pKWBb940dYMJ4I5N-U_z-9" target="pKWBb940dYMJ4I5N-U_z-15">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-9" value="Layer3 - 业务逻辑层" style="swimlane;whiteSpace=wrap;html=1;collapsible=0;fillColor=#DCE6F2;fontColor=#333333;strokeColor=#666666;rounded=1;swimlaneFillColor=#F8FAFC;startSize=20;" vertex="1" parent="1">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-9" value="Layer3 - 业务逻辑层" style="swimlane;whiteSpace=wrap;html=1;collapsible=0;fillColor=#DCE6F2;fontColor=#000000;strokeColor=#666666;rounded=1;swimlaneFillColor=#F8FAFC;startSize=20;" vertex="1" parent="1">
           <mxGeometry x="60" y="370" width="580" height="110" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-10" value="&lt;b&gt;知识库与&lt;span style=&quot;background-color: initial;&quot;&gt;文档管理&lt;/span&gt;&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;语料维护与任务派发&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;fillColor=#E8F4FD;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
