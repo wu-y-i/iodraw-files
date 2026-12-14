@@ -28,10 +28,10 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-8" value="多租户与权限管理" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-5">
           <mxGeometry x="280" y="35" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-9" value="Layer2 - 接入层" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-9" value="Layer2 - 业务逻辑层" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="140" y="350" width="410" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-10" value="API路由与鉴权" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-10" value="知识库与&lt;div&gt;文档管理&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
           <mxGeometry x="10" y="35" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-11" value="Admin系统管理" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
