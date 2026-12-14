@@ -117,6 +117,9 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-40" value="异步消费" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="414" y="460" width="87" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-41" value="API / MCP调用" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="690" y="520" width="87" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
