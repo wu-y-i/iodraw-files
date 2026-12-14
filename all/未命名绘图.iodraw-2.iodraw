@@ -40,8 +40,8 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-12" value="Agentic对话与GraphRag" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
           <mxGeometry x="280" y="35" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-13" value="DeepDoc异步解析与分块" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
-          <mxGeometry x="410" y="35" width="120" height="60" as="geometry" />
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-13" value="DeepDoc异步解析与分块&lt;div&gt;（OCR / 版面 / 表格）&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
+          <mxGeometry x="410" y="35" width="150" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
