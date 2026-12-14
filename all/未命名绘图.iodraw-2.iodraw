@@ -46,7 +46,7 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-12" value="Agentic对话与GraphRAG" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;fillColor=#E8F4FD;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
           <mxGeometry x="300" y="35" width="110" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-13" value="DeepDoc异步解析与分块&lt;div&gt;（OCR / 版面 / 表格）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-13" value="DeepDoc异步解析与分块&lt;div&gt;（OCR / 版面 / 表格）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;fillColor=#FFF3E0;" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-9">
           <mxGeometry x="430" y="35" width="140" height="60" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="pKWBb940dYMJ4I5N-U_z-15" target="pKWBb940dYMJ4I5N-U_z-20">
