@@ -40,7 +40,7 @@
         <mxCell id="pKWBb940dYMJ4I5N-U_z-64" value="统一网关与租户管控" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=8;fontStyle=1" vertex="1" parent="pKWBb940dYMJ4I5N-U_z-5">
           <mxGeometry x="440" width="140" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="pKWBb940dYMJ4I5N-U_z-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;" edge="1" parent="1" source="pKWBb940dYMJ4I5N-U_z-9" target="pKWBb940dYMJ4I5N-U_z-15">
+        <mxCell id="pKWBb940dYMJ4I5N-U_z-75" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;fontSize=12;strokeWidth=2;" edge="1" parent="1" source="pKWBb940dYMJ4I5N-U_z-9" target="pKWBb940dYMJ4I5N-U_z-15">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-9" value="Layer3 - 业务逻辑层" style="swimlane;whiteSpace=wrap;html=1;collapsible=0;fillColor=#DCE6F2;fontColor=#333333;strokeColor=#666666;rounded=1;swimlaneFillColor=#F8FAFC;startSize=20;" vertex="1" parent="1">
@@ -128,7 +128,7 @@
           <mxGeometry x="220" y="480" width="87" height="40" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-40" value="异步消费" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" vertex="1" parent="1">
-          <mxGeometry x="410" y="480" width="87" height="40" as="geometry" />
+          <mxGeometry x="390" y="480" width="87" height="40" as="geometry" />
         </mxCell>
         <mxCell id="pKWBb940dYMJ4I5N-U_z-41" value="API / MCP调用" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" vertex="1" parent="1">
           <mxGeometry x="700" y="540" width="87" height="30" as="geometry" />
